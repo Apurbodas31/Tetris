@@ -1,0 +1,20 @@
+﻿body
+{
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+    overflow: hidden;
+}
+
+.game-container{
+    position: relative;
+    margin: 0 auto;
+    margin-top: 10px;
+    width: 640px;
+    height: 600px;
+    outline: 1px solid white;
+}
+
+.game-canvas{
+    background-color: wheat;
+}
